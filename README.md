@@ -48,8 +48,8 @@ Seeking AI/ML internship opportunities where I can apply my technical skills, ga
 ### 📫 Connect With Me
 
 - **GitHub:** [DathurkaTejashwini24](https://github.com/DathurkaTejashwini24)
-- **LinkedIn:** Add your LinkedIn profile link here.
-- **Email:** Add your professional email here.
+- **LinkedIn:** www.linkedin.com/in/tejashwini-dathurka-b75285367
+- **Email:** dathurkatejashwini@gmail.com
 
 ---
 
