@@ -4,12 +4,43 @@
 
 I'm passionate about developing innovative applications using Python, Artificial Intelligence, Machine Learning, and Web Development. I enjoy learning new technologies and building projects that solve real-world problems.
 
-### 💻 Technical Skills
+💻 Technical Skills
 
-- **Programming Languages:** Python
-- **Web Technologies:** HTML, CSS, JavaScript
-- **AI & Machine Learning:** Machine Learning, NLP, Scikit-learn
-- **Tools:** VS Code, Git, GitHub
+Category
+
+Technologies
+
+Programming Languages
+
+Python
+
+Frontend Development
+
+HTML, CSS, JavaScript
+
+Backend Development
+
+Flask
+
+AI & Machine Learning
+
+Machine Learning, Scikit-learn
+
+Natural Language Processing
+
+NLP, Text Processing
+
+Database
+
+SQL, Database Management
+
+Development Tools
+
+VS Code, Git, GitHub
+
+Other Skills
+
+Data Analysis, Problem Solving
 
 ### 🚀 Projects
 
